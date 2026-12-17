@@ -4,6 +4,17 @@ Turkcell, Türk Telekom ve Vodafone hakkında Ekim 2023 – Eylül 2025 arasınd
 
 Vaka sayfası: https://ozgurnurettinozturk.com/telekom-marka-itibar-analizi
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Turkcell, Türk Telekom ve Vodafone'un itibarını haber sayısıyla değil, haberlerin konusu ve tonuyla karşılaştırmak. |
+| **Yaklaşım** | İki yılda Google News'te çıkan 3.004 başlığı topladım, markanın başlıkta geçtiği 1.562 habere indirdim ve her birini konu ile tona göre etiketledim. Kuralları dondurup ayrı tutulan 150 başlıkta doğruluğu test ettim (%78,7). |
+| **Bulgu** | En çok haber çıkan marka en iyi tona sahip değil. Türk Telekom'un olumsuz haberlerinin yarısı her yaz tekrarlayan zam duyuruları. Markanın kendi haber siteleri çıkarılınca Turkcell ile Türk Telekom arasındaki ton farkı 11,3 puandan 3,5'e iniyor. |
+| **Önerilen aksiyon** | Vodafone görünürlüğünü artırabilir; Türk Telekom zam iletişimini yaz takvimine göre önceden planlamalı; Turkcell itibarını kendi mecrasıyla değil bağımsız basındaki tonla ölçmeli. |
+<!-- /ozet -->
+
 ## Bulgular
 
 | Marka | Başlık (n) | Olumsuz | Net ton | Net ton, bağımsız basın |
